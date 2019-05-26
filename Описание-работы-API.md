@@ -1,3 +1,7 @@
-POST-запрос: https://thesisttsp2000250824trial.hanatrial.ondemand.com/thesisTts-1.0/get_audio
+POST-запрос: 
+https://thesisttsp2000250824trial.hanatrial.ondemand.com/thesisTts-1.0/get_audio
 
-Тело запроса: { "input": String }
+Тело запроса (JSON): 
+{ 
+    "input": String 
+}
